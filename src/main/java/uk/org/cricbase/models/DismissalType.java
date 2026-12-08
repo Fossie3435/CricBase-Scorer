@@ -1,0 +1,16 @@
+package uk.org.cricbase.models;
+
+public enum DismissalType {
+	BOWLED,
+	LBW,
+	CAUGHT,
+	STUMPED,
+	RUN_OUT,
+	HIT_WICKET,
+	OBSTRUCTING_THE_FIELD,
+	HIT_BALL_TWICE,
+	HANDLED_THE_BALL,
+	TIMED_OUT,
+	RETIRED_OUT,
+	RETIRED_NOT_OUT
+}
